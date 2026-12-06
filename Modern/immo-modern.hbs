@@ -1,0 +1,135 @@
+{
+
+	"name" : "Immo Modern",
+
+	"width" : 1024,
+
+	"height" : 660,
+
+	"spawnDistance" : 200,
+
+	"bg" : { "type" : "grass", "width" : 950, "height" : 443, "kickOffRadius" : 80, "cornerRadius" : 0, "rustball" : { "theme" : "immo" } },
+
+	"vertexes" : [
+		/* 0 */ { "x" : 0, "y" : 443, "trait" : "kickOffBarrier" },
+		/* 1 */ { "x" : 0, "y" : 80, "trait" : "kickOffBarrier" },
+		/* 2 */ { "x" : 0, "y" : -80, "trait" : "kickOffBarrier" },
+		/* 3 */ { "x" : 0, "y" : -443, "trait" : "kickOffBarrier" },
+
+		/* 4 */ { "x" : -950, "y" : -100 },
+		/* 5 */ { "x" : -950, "y" : 100 },
+		/* 6 */ { "x" : 950, "y" : -100 },
+		/* 7 */ { "x" : 950, "y" : 100 },
+
+		/* 8 */ { "x" : -990, "y" : -80, "trait" : "goalNet" },
+		/* 9 */ { "x" : -990, "y" : 80, "trait" : "goalNet" },
+		/* 10 */ { "x" : 990, "y" : -80, "trait" : "goalNet" },
+		/* 11 */ { "x" : 990, "y" : 80, "trait" : "goalNet" },
+
+		/* 12 */ { "x" : -950, "y" : 320, "cMask" : [] },
+		/* 13 */ { "x" : -950, "y" : -320, "cMask" : [] },
+		/* 14 */ { "x" : 950, "y" : -320, "cMask" : [] },
+		/* 15 */ { "x" : 950, "y" : 320, "cMask" : [] },
+
+		/* 16 */ { "x" : -950, "y" : -443, "trait" : "ballArea" },
+		/* 17 */ { "x" : 950, "y" : -443, "trait" : "ballArea" },
+		/* 18 */ { "x" : 950, "y" : 443, "trait" : "ballArea" },
+		/* 19 */ { "x" : -950, "y" : 443, "trait" : "ballArea" },
+
+		/* 20 */ { "x" : 0, "y" : 477, "trait" : "kickOffBarrier" },
+		/* 21 */ { "x" : 0, "y" : -477, "trait" : "kickOffBarrier" },
+
+	],
+
+	"segments" : [
+		{ "v0" : 4, "v1" : 8, "curve" : -90, "trait" : "goalNet", "color" : "c8d6cc" },
+		{ "v0" : 8, "v1" : 9, "trait" : "goalNet", "color" : "c8d6cc" },
+		{ "v0" : 9, "v1" : 5, "curve" : -90, "trait" : "goalNet", "color" : "c8d6cc" },
+		{ "v0" : 6, "v1" : 10, "curve" : 90, "trait" : "goalNet", "color" : "c8d6cc" },
+		{ "v0" : 10, "v1" : 11, "trait" : "goalNet", "color" : "c8d6cc" },
+		{ "v0" : 11, "v1" : 7, "curve" : 90, "trait" : "goalNet", "color" : "c8d6cc" },
+
+		{ "v0" : 0, "v1" : 1, "trait" : "kickOffBarrier", "vis" : true, "color" : "ffffff" },
+		{ "v0" : 1, "v1" : 2, "curve" : 180, "cGroup" : ["blueKO" ], "trait" : "kickOffBarrier", "vis" : true, "color" : "ffffff" },
+		{ "v0" : 1, "v1" : 2, "curve" : -180, "cGroup" : ["redKO" ], "trait" : "kickOffBarrier", "vis" : true, "color" : "ffffff" },
+		{ "v0" : 2, "v1" : 3, "trait" : "kickOffBarrier", "vis" : true, "color" : "ffffff" },
+		{ "v0" : 20, "v1" : 0, "trait" : "kickOffBarrier" },
+		{ "v0" : 3, "v1" : 21, "trait" : "kickOffBarrier" },
+
+		{ "v0" : 13, "v1" : 12, "curve" : 145, "vis" : true, "color" : "ffffff", "cMask" : [] },
+		{ "v0" : 14, "v1" : 15, "curve" : -145, "vis" : true, "color" : "ffffff", "cMask" : [] },
+
+		{ "v0" : 19, "v1" : 18, "trait" : "ballArea", "vis" : true, "color" : "ffffff" },
+		{ "v0" : 16, "v1" : 17, "trait" : "ballArea", "vis" : true, "color" : "ffffff" },
+		{ "v0" : 19, "v1" : 5, "trait" : "ballArea", "vis" : true, "color" : "ffffff" },
+		{ "v0" : 16, "v1" : 4, "trait" : "ballArea", "vis" : true, "color" : "ffffff" },
+		{ "v0" : 17, "v1" : 6, "trait" : "ballArea", "vis" : true, "color" : "ffffff" },
+		{ "v0" : 7, "v1" : 18, "trait" : "ballArea", "vis" : true, "color" : "ffffff" },
+
+		{ "v0" : 4, "v1" : 5, "vis" : true, "color" : "ffffff", "cMask" : [] },
+		{ "v0" : 6, "v1" : 7, "vis" : true, "color" : "ffffff", "cMask" : [] }
+
+	],
+
+	"goals" : [
+		{ "p0" : [-950,-100 ], "p1" : [-950,100 ], "team" : "red" },
+		{ "p0" : [950,100 ], "p1" : [950,-100 ], "team" : "blue" }
+
+	],
+
+	"discs" : [
+		{ "pos" : [-950,100 ], "color" : "E56E56", "trait" : "goalPost" },
+		{ "pos" : [-950,-100 ], "color" : "E56E56", "trait" : "goalPost" },
+		{ "pos" : [950,100 ], "color" : "5689E5", "trait" : "goalPost" },
+		{ "pos" : [950,-100 ], "color" : "5689E5", "trait" : "goalPost" }
+
+	],
+
+	"planes" : [
+		{ "normal" : [0,1 ], "dist" : -477, "bCoef" : 0.1 },
+		{ "normal" : [0,-1 ], "dist" : -477, "bCoef" : 0.1 },
+		{ "normal" : [1,0 ], "dist" : -1024, "bCoef" : 0.1 },
+		{ "normal" : [-1,0 ], "dist" : -1024, "bCoef" : 0.1 },
+
+		{ "normal" : [0,1 ], "dist" : -444, "bCoef" : 0.5, "trait" : "ballArea" },
+		{ "normal" : [0,-1 ], "dist" : -444, "bCoef" : 0.5, "trait" : "ballArea" }
+
+	],
+
+	"traits" : {
+		"ballArea" : { "vis" : false, "bCoef" : 1, "cMask" : ["ball" ] },
+		"goalPost" : { "radius" : 8, "invMass" : 0, "bCoef" : 0.5 },
+		"goalNet" : { "vis" : true, "bCoef" : 0.1, "cMask" : ["ball" ] },
+		"kickOffBarrier" : { "vis" : false, "bCoef" : 0.1, "cGroup" : ["redKO","blueKO" ], "cMask" : ["red","blue" ] }
+
+	},
+
+	"playerPhysics" : {
+		"bCoef" : 0.5,
+		"invMass" : 0.5,
+		"damping" : 0.975,
+		"acceleration" : 0.0945,
+		"kickingAcceleration" : 0.0735,
+		"kickingDamping" : 0.975,
+		"kickStrength" : 7.5
+
+	},
+
+	"ballPhysics" : {
+		"radius" : 8,
+		"bCoef" : 0.6,
+		"invMass" : 1,
+		"damping" : 0.99,
+		"color" : "ffffff"
+
+	},
+
+	"rustball" : {
+		"scenery" : {
+			"stands" : [
+				{ "x" : -475, "y" : -498, "width" : 950, "height" : 48, "style" : "terrace", "density" : 1, "crowdStyle" : "supporters", "team" : "blue" },
+				{ "x" : 475, "y" : -498, "width" : 950, "height" : 48, "style" : "terrace", "density" : 1, "crowdStyle" : "supporters", "team" : "red" }
+			]
+		}
+	}
+}
