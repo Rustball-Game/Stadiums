@@ -1,24 +1,32 @@
-# Third-party stadiums
+# Third-party notices
 
-Some stadiums in this repository were taken from other MIT-licensed projects. The files keep their original content, except where noted. Each one is covered by the MIT License below.
+## For Headless Bots/jjrs-rs5.hbs and jjrs-rs5.js
 
-## Community/jjrs-rs5.hbs
+Both files are based on [JJRS by jakjus](https://github.com/jakjus/jjrs) and are covered by the MIT License below.
 
-- Source: https://github.com/jakjus/jjrs (`maps/rs5.hbs`), display name "JJRS".
-- Copyright (c) 2024 Jakub Juszko.
-- Change: three opaque 8-digit colors (`ffffffff`) were shortened to 6 digits (`ffffff`), because the Rustball HBS parser accepts only six digits or `transparent`. The rendered color is unchanged.
-- Only the stadium geometry was imported. The Real Soccer room script of that project is not part of this repository.
+- `jjrs-rs5.hbs` is based on `maps/rs5.hbs`. Three opaque 8-digit colors (`ffffffff`) were shortened to 6 digits (`ffffff`) for the Rustball HBS parser.
+- `jjrs-rs5.js` is a Rustball port of the JJRS Real Soccer room script, bundled for the Rustball Headless Bot.
 
-## Community/penalty.hbs
+## JJRS license
 
-- Source: https://github.com/thenorthstar/HaxBall-Advanced-Penalty-Bot (`maps/penalty.hbs`), display name "Penalty".
-- Copyright (c) 2021 thenorthstar.
-- No change. Only the stadium geometry was imported; the penalty bot script of that project is not part of this repository.
+MIT License
 
-## License (MIT, applies to the two files above)
+Copyright (c) 2024 Jakub Juszko
 
-Permission is hereby granted, free of charge, to any person obtaining a copy of the software and associated documentation files, to deal in the software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies, subject to the following conditions: the above copyright notice and this permission notice shall be included in all copies or substantial portions of the software.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-The full license texts are in the original repositories: jakjus/jjrs (LICENSE, Copyright (c) 2024 Jakub Juszko) and thenorthstar/HaxBall-Advanced-Penalty-Bot (LICENSE, Copyright (c) 2021 thenorthstar).
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
