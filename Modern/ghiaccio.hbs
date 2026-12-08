@@ -82,7 +82,7 @@
 		"goalNet" : { "vis" : true, "bCoef" : 0.1, "cMask" : ["ball"] }, 
 		"kickOffBarrier" : { "vis" : false, "bCoef" : 0.1, "cGroup" : ["redKO", "blueKO"], "cMask" : ["red", "blue"] }
 	},
-	"rustball" : {
+	"rustball" : { "description" : "Ice pitch: players slip and their speed is capped, the ball slides across the field.",
 		"zones" : [
 			{ "name" : "Ghiaccio giocatori", "x" : -370, "y" : -170, "w" : 740, "h" : 340, "affects" : "players", "effects" : [ { "type" : "slip", "value" : 0.8 }, { "type" : "acceleration", "value" : 0.35 }, { "type" : "maxSpeed", "value" : 2.5 } ] },
 			{ "name" : "Ghiaccio palla", "x" : -370, "y" : -170, "w" : 740, "h" : 340, "affects" : "ball", "effects" : [ { "type" : "slip", "value" : 0.8 } ] }
