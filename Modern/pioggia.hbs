@@ -84,8 +84,9 @@
 	},
 	"rustball" : {
 		"zones" : [
-			{ "name" : "Pantano", "x" : -250, "y" : -110, "w" : 110, "h" : 70, "damping" : 0.98, "acceleration" : 1.0, "friction" : 0.005 },
-			{ "name" : "Pantano", "x" :  140, "y" :   40, "w" : 110, "h" : 70, "damping" : 0.98, "acceleration" : 1.0, "friction" : 0.005 }
+			{ "name" : "Pantano", "x" : -250, "y" : -110, "w" : 110, "h" : 70, "effects" : [ { "type" : "damping", "value" : 0.98 }, { "type" : "friction", "value" : 0.005 } ] },
+			{ "name" : "Pantano", "x" :  140, "y" :   40, "w" : 110, "h" : 70, "effects" : [ { "type" : "damping", "value" : 0.98 }, { "type" : "friction", "value" : 0.005 } ] },
+			{ "name" : "Raffiche", "x" : -370, "y" : -170, "w" : 740, "h" : 340, "effects" : [ { "type" : "wind", "value" : [ 0.01, 0.0 ], "cycle" : { "period" : 900, "on" : 300, "offset" : 0, "fade" : 90 } } ] }
 		],
 		"tint" : { "color" : "5F7384", "alpha" : 0.22 },
 		"weather" : { "kind" : "rain", "intensity" : 0.6 }
