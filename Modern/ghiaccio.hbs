@@ -6,7 +6,7 @@
 	
 	"spawnDistance" : 170,
 	
-	"bg" : { "type" : "grass", "width" : 370, "height" : 170, "kickOffRadius" : 75, "cornerRadius" : 0 },
+	"bg" : { "type" : "grass", "width" : 370, "height" : 170, "kickOffRadius" : 75, "cornerRadius" : 0, "rustball" : { "theme" : "ice" } },
 
 	"vertexes" : [
 		{ "x" : -370, "y" : 170,  "trait" : "ballArea" },
@@ -86,7 +86,6 @@
 		"zones" : [
 			{ "name" : "Ghiaccio giocatori", "x" : -370, "y" : -170, "w" : 740, "h" : 340, "affects" : "players", "effects" : [ { "type" : "slip", "value" : 0.8 }, { "type" : "acceleration", "value" : 0.35 }, { "type" : "maxSpeed", "value" : 2.5 } ] },
 			{ "name" : "Ghiaccio palla", "x" : -370, "y" : -170, "w" : 740, "h" : 340, "affects" : "ball", "effects" : [ { "type" : "slip", "value" : 0.8 } ] }
-		],
-		"tint" : { "color" : "9FD8F0", "alpha" : 0.18 }
+		]
 	}
 }
