@@ -82,7 +82,9 @@
 		"goalNet" : { "vis" : true, "bCoef" : 0.1, "cMask" : ["ball"] }, 
 		"kickOffBarrier" : { "vis" : false, "bCoef" : 0.1, "cGroup" : ["redKO", "blueKO"], "cMask" : ["red", "blue"] }
 	},
-	"rustball" : { "weather" : { "kind" : "snow", "intensity" : 0.5 }, "description" : "Ice pitch with falling snow: players slip, their speed is capped, and the ball slides across the field.",
+	"rustball" : {
+		"rules": ["haxball", "football"],
+		"football": { "halfWidth": 370, "halfHeight": 170, "goalHalfWidth": 64 }, "weather" : { "kind" : "snow", "intensity" : 0.5 }, "description" : "Ice pitch with falling snow: players slip, their speed is capped, and the ball slides across the field.",
 		"zones" : [
 			{ "name" : "Ghiaccio giocatori", "x" : -370, "y" : -170, "w" : 740, "h" : 340, "affects" : "players", "effects" : [ { "type" : "slip", "value" : 0.8 }, { "type" : "acceleration", "value" : 0.35 }, { "type" : "maxSpeed", "value" : 2.5 } ] },
 			{ "name" : "Ghiaccio palla", "x" : -370, "y" : -170, "w" : 740, "h" : 340, "affects" : "ball", "effects" : [ { "type" : "slip", "value" : 0.8 } ] }

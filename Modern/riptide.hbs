@@ -83,6 +83,8 @@
 		"kickOffBarrier" : { "vis" : false, "bCoef" : 0.1, "cGroup" : ["redKO", "blueKO"], "cMask" : ["red", "blue"] }
 	},
 	"rustball" : {
+		"rules": ["haxball", "football"],
+		"football": { "halfWidth": 370, "halfHeight": 170, "goalHalfWidth": 64 },
 		"description" : "Two halves with opposite currents that switch every few seconds: time your passes.",
 		"zones" : [
 			{ "name" : "Left current", "x" : -370, "y" : -170, "w" : 369, "h" : 340, "effects" : [ { "type" : "wind", "value" : [ 0.015, 0.0 ], "cycle" : { "period" : 600, "on" : 300, "offset" : 0, "fade" : 60 } } ] },

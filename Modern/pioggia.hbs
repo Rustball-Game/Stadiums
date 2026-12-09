@@ -82,7 +82,9 @@
 		"goalNet" : { "vis" : true, "bCoef" : 0.1, "cMask" : ["ball"] }, 
 		"kickOffBarrier" : { "vis" : false, "bCoef" : 0.1, "cGroup" : ["redKO", "blueKO"], "cMask" : ["red", "blue"] }
 	},
-	"rustball" : { "description" : "Rain, mud zones that slow the ball and players, and gusting wind. Grey-blue tint.",
+	"rustball" : {
+		"rules": ["haxball", "football"],
+		"football": { "halfWidth": 370, "halfHeight": 170, "goalHalfWidth": 64 }, "description" : "Rain, mud zones that slow the ball and players, and gusting wind. Grey-blue tint.",
 		"zones" : [
 			{ "name" : "Pantano", "x" : -250, "y" : -110, "w" : 110, "h" : 70, "effects" : [ { "type" : "damping", "value" : 0.98 }, { "type" : "friction", "value" : 0.005 } ] },
 			{ "name" : "Pantano", "x" :  140, "y" :   40, "w" : 110, "h" : 70, "effects" : [ { "type" : "damping", "value" : 0.98 }, { "type" : "friction", "value" : 0.005 } ] },

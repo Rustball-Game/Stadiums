@@ -82,7 +82,9 @@
 		"goalNet" : { "vis" : true, "bCoef" : 0.1, "cMask" : ["ball"] }, 
 		"kickOffBarrier" : { "vis" : false, "bCoef" : 0.1, "cGroup" : ["redKO", "blueKO"], "cMask" : ["red", "blue"] }
 	},
-	"rustball" : {
+	"rustball" : {
+		"rules": ["haxball", "football"],
+		"football": { "halfWidth": 370, "halfHeight": 170, "goalHalfWidth": 64 },
 		"description" : "Classic pitch in soft fog: a light haze drifts over the field, players stay easy to see.",
 		"weather" : { "kind" : "fog", "intensity" : 0.6 }
 	}
