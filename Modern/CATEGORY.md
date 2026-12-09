@@ -1,1 +1,1 @@
-Stadiums for Futball, the football mode of Rustball. Throw-ins, corners, goal kicks, offside, fouls and penalties follow football rules. Pick one of these and turn on Futball rules in the room settings.
+The modern stadiums for Rustball. They work in both the classic HaxBall mode and Futball mode, with throw-ins, corners, goal kicks, offside, fouls and penalties. They also come with different weather conditions and difficulty levels: a frozen pitch, fog, or a night match.
