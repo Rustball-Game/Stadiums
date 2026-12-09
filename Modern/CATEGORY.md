@@ -1,1 +1,7 @@
-The modern stadiums for Rustball. They work in both the classic HaxBall mode and Futball mode, with throw-ins, corners, goal kicks, offside, fouls and penalties. They also come with different weather conditions and difficulty levels: a frozen pitch, fog, or a night match.
+**Modern stadiums**
+
+Built for Rustball. Every stadium here plays in both classic HaxBall and **Futball** mode, with throw-ins, corners, offside, fouls and penalties.
+
+- **Weather**: a frozen pitch, fog and rain that turns the ground to mud
+- **Night**: floodlit arenas where every penalty area glows
+- **Surprises**: wind gusts, puddles and slippery patches
