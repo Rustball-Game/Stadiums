@@ -1799,7 +1799,7 @@
   },
   "redSpawnPoints": [],
   "blueSpawnPoints": [],
-  "rustball": { "description" : "Football pitch with real rules: throw-ins, corners, offside, fouls and penalties.",
+  "rustball": { "description" : "Full-size football: throw-ins, corners, offside, tackles and penalties. Real rules on a big pitch, so every restart counts.",
     "rules": [
       "haxball",
       "football"
@@ -1807,7 +1807,11 @@
     "football": {
       "halfWidth": 862.5,
       "halfHeight": 457.5,
-      "goalHalfWidth": 93
+      "goalHalfWidth": 93,
+      "penaltyAreas": [
+      { "team" : "red", "points" : [ [-862.5, -183], [-607.5, -183], [-607.5, 183], [-862.5, 183] ], "spot" : [-705, 0] },
+      { "team" : "blue", "points" : [ [862.5, -183], [607.5, -183], [607.5, 183], [862.5, 183] ], "spot" : [705, 0] }
+    ]
     }
   }
 }
