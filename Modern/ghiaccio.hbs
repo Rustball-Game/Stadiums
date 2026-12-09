@@ -84,10 +84,14 @@
 	},
 	"rustball" : {
 		"rules": ["haxball", "football"],
-		"football": { "halfWidth": 370, "halfHeight": 170, "goalHalfWidth": 64 }, "weather" : { "kind" : "snow", "intensity" : 0.5 }, "description" : "Ice pitch with falling snow: players slip, their speed is capped, and the ball slides across the field.",
+		"football": { "halfWidth": 370, "halfHeight": 170, "goalHalfWidth": 64 }, "weather" : { "kind" : "snow", "intensity" : 0.5 }, "description" : "Pitch with falling snow and three patches of ice: players slip and their speed is capped on them, the ball slides across them.",
 		"zones" : [
-			{ "name" : "Ghiaccio giocatori", "x" : -370, "y" : -170, "w" : 740, "h" : 340, "affects" : "players", "effects" : [ { "type" : "slip", "value" : 0.8 }, { "type" : "acceleration", "value" : 0.35 }, { "type" : "maxSpeed", "value" : 2.5 } ] },
-			{ "name" : "Ghiaccio palla", "x" : -370, "y" : -170, "w" : 740, "h" : 340, "affects" : "ball", "effects" : [ { "type" : "slip", "value" : 0.8 } ] }
+			{ "name" : "Ghiaccio 1 giocatori", "points" : [ [-130, -55], [-138, -29], [-160, -8], [-192, 3], [-228, 3], [-260, -8], [-282, -29], [-290, -55], [-282, -81], [-260, -102], [-228, -113], [-192, -113], [-160, -102], [-138, -81] ], "affects" : "players", "effects" : [ { "type" : "slip", "value" : 0.8 }, { "type" : "acceleration", "value" : 0.35 }, { "type" : "maxSpeed", "value" : 2.5 } ] },
+			{ "name" : "Ghiaccio 1 palla", "points" : [ [-130, -55], [-138, -29], [-160, -8], [-192, 3], [-228, 3], [-260, -8], [-282, -29], [-290, -55], [-282, -81], [-260, -102], [-228, -113], [-192, -113], [-160, -102], [-138, -81] ], "affects" : "ball", "effects" : [ { "type" : "slip", "value" : 0.8 } ] },
+			{ "name" : "Ghiaccio 2 giocatori", "points" : [ [95, 60], [87, 84], [63, 103], [29, 114], [-9, 114], [-43, 103], [-67, 84], [-75, 60], [-67, 36], [-43, 17], [-9, 6], [29, 6], [63, 17], [87, 36] ], "affects" : "players", "effects" : [ { "type" : "slip", "value" : 0.8 }, { "type" : "acceleration", "value" : 0.35 }, { "type" : "maxSpeed", "value" : 2.5 } ] },
+			{ "name" : "Ghiaccio 2 palla", "points" : [ [95, 60], [87, 84], [63, 103], [29, 114], [-9, 114], [-43, 103], [-67, 84], [-75, 60], [-67, 36], [-43, 17], [-9, 6], [29, 6], [63, 17], [87, 36] ], "affects" : "ball", "effects" : [ { "type" : "slip", "value" : 0.8 } ] },
+			{ "name" : "Ghiaccio 3 giocatori", "points" : [ [285, -45], [277, -19], [255, 2], [223, 13], [187, 13], [155, 2], [133, -19], [125, -45], [133, -71], [155, -92], [187, -103], [223, -103], [255, -92], [277, -71] ], "affects" : "players", "effects" : [ { "type" : "slip", "value" : 0.8 }, { "type" : "acceleration", "value" : 0.35 }, { "type" : "maxSpeed", "value" : 2.5 } ] },
+			{ "name" : "Ghiaccio 3 palla", "points" : [ [285, -45], [277, -19], [255, 2], [223, 13], [187, 13], [155, 2], [133, -19], [125, -45], [133, -71], [155, -92], [187, -103], [223, -103], [255, -92], [277, -71] ], "affects" : "ball", "effects" : [ { "type" : "slip", "value" : 0.8 } ] }
 		]
 	}
 }
