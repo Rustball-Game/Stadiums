@@ -84,11 +84,11 @@
 	},
 	"rustball" : {
 		"rules": ["haxball", "football"],
-		"football": { "halfWidth": 370, "halfHeight": 170, "goalHalfWidth": 64 }, "weather" : { "kind" : "snow", "intensity" : 0.5 }, "description" : "Pitch with falling snow and three patches of ice: players and the ball slide across them and players accelerate slowly.",
+		"football": { "halfWidth": 370, "halfHeight": 170, "goalHalfWidth": 64 }, "weather" : { "kind" : "snow", "intensity" : 0.5 }, "description" : "Snowy pitch: two ice patches to slide on, and a mud patch in the centre that slows everything down.",
 		"zones" : [
-			{ "name" : "Ghiaccio 1", "points" : [ [-130, -55], [-138, -29], [-160, -8], [-192, 3], [-228, 3], [-260, -8], [-282, -29], [-290, -55], [-282, -81], [-260, -102], [-228, -113], [-192, -113], [-160, -102], [-138, -81] ], "affects" : "all", "effects" : [ { "type" : "slip", "value" : 0.8 }, { "type" : "acceleration", "value" : 0.35 } ] },
-			{ "name" : "Ghiaccio 2", "points" : [ [95, 60], [87, 84], [63, 103], [29, 114], [-9, 114], [-43, 103], [-67, 84], [-75, 60], [-67, 36], [-43, 17], [-9, 6], [29, 6], [63, 17], [87, 36] ], "affects" : "all", "effects" : [ { "type" : "slip", "value" : 0.8 }, { "type" : "acceleration", "value" : 0.35 } ] },
-			{ "name" : "Ghiaccio 3", "points" : [ [285, -45], [277, -19], [255, 2], [223, 13], [187, 13], [155, 2], [133, -19], [125, -45], [133, -71], [155, -92], [187, -103], [223, -103], [255, -92], [277, -71] ], "affects" : "all", "effects" : [ { "type" : "slip", "value" : 0.8 }, { "type" : "acceleration", "value" : 0.35 } ] }
+			{ "name" : "Ghiaccio 1", "points" : [ [-158, -55], [-163, -39], [-178, -25], [-198, -18], [-222, -18], [-242, -25], [-257, -39], [-262, -55], [-257, -71], [-242, -85], [-222, -92], [-198, -92], [-178, -85], [-163, -71] ], "affects" : "all", "effects" : [ { "type" : "slip", "value" : 0.8 }, { "type" : "acceleration", "value" : 0.35 } ] },
+			{ "name" : "Ghiaccio 2", "points" : [ [262, 50], [257, 66], [242, 80], [222, 87], [198, 87], [178, 80], [163, 66], [158, 50], [163, 34], [178, 20], [198, 13], [222, 13], [242, 20], [257, 34] ], "affects" : "all", "effects" : [ { "type" : "slip", "value" : 0.8 }, { "type" : "acceleration", "value" : 0.35 } ] },
+			{ "name" : "Pantano", "points" : [ [50, 0], [45, 15], [31, 27], [11, 33], [-11, 33], [-31, 27], [-45, 15], [-50, 0], [-45, -15], [-31, -27], [-11, -33], [11, -33], [31, -27], [45, -15] ], "affects" : "all", "effects" : [ { "type" : "friction", "value" : 0.005 } ] }
 		]
 	}
 }
