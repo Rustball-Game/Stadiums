@@ -84,7 +84,10 @@
 	},
 	"rustball" : {
 		"rules": ["haxball", "football"],
-		"football": { "halfWidth": 370, "halfHeight": 170, "goalHalfWidth": 64 }, "description" : "Rain, mud zones that slow the ball and players, and gusting wind. Grey-blue tint.",
+		"football": { "halfWidth": 370, "halfHeight": 170, "goalHalfWidth": 64, "penaltyAreas": [
+      { "team" : "red", "points" : [ [-370, -78.5], [-261, -78.5], [-261, 78.5], [-370, 78.5] ], "spot" : [-302.5, 0] },
+      { "team" : "blue", "points" : [ [370, -78.5], [261, -78.5], [261, 78.5], [370, 78.5] ], "spot" : [302.5, 0] }
+    ] }, "description" : "Grey rain and gusting wind: mud patches drag the ball and players down, and every penalty area is ready for the spot kick.",
 		"zones" : [
 			{ "name" : "Pantano", "x" : -250, "y" : -110, "w" : 110, "h" : 70, "effects" : [ { "type" : "damping", "value" : 0.98 }, { "type" : "friction", "value" : 0.005 } ] },
 			{ "name" : "Pantano", "x" :  140, "y" :   40, "w" : 110, "h" : 70, "effects" : [ { "type" : "damping", "value" : 0.98 }, { "type" : "friction", "value" : 0.005 } ] },
