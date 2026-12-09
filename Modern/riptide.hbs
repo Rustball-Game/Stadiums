@@ -84,8 +84,11 @@
 	},
 	"rustball" : {
 		"rules": ["haxball", "football"],
-		"football": { "halfWidth": 370, "halfHeight": 170, "goalHalfWidth": 64 },
-		"description" : "Two halves with opposite currents that switch every few seconds: time your passes.",
+		"football": { "halfWidth": 370, "halfHeight": 170, "goalHalfWidth": 64, "penaltyAreas": [
+      { "team" : "red", "points" : [ [-370, -78.5], [-261, -78.5], [-261, 78.5], [-370, 78.5] ], "spot" : [-302.5, 0] },
+      { "team" : "blue", "points" : [ [370, -78.5], [261, -78.5], [261, 78.5], [370, 78.5] ], "spot" : [302.5, 0] }
+    ] },
+		"description" : "The tide turns every few seconds: read the current, time your passes and strike when the flow carries the ball into goal.",
 		"zones" : [
 			{ "name" : "Left current", "x" : -370, "y" : -170, "w" : 369, "h" : 340, "effects" : [ { "type" : "wind", "value" : [ 0.015, 0.0 ], "cycle" : { "period" : 600, "on" : 300, "offset" : 0, "fade" : 60 } } ] },
 			{ "name" : "Right current", "x" : 0, "y" : -170, "w" : 370, "h" : 340, "effects" : [ { "type" : "wind", "value" : [ -0.015, 0.0 ], "cycle" : { "period" : 600, "on" : 300, "offset" : 300, "fade" : 60 } } ] }
