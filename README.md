@@ -4,7 +4,7 @@ This is the official stadium repository of [Rustball](https://www.rustball.eu), 
 
 Stadiums use the `.hbs` format, the same stadium format as HaxBall, so a stadium you already made for HaxBall can be proposed here too (Rustball is an independent project, not affiliated with HaxBall).
 
-Each folder is a category (`Original`, `Modern`, …) and each `.hbs` file in it is a stadium. The Rustball server keeps a copy of this repository and refreshes it every 24 hours, so the game never reads GitHub directly.
+Each folder is a category (`Original`, `Modern`, …) and each `.hbs` file in it is a stadium. A `CATEGORY.md` file in a folder is the short description shown above that category's stadiums (plain text, one paragraph). The Rustball server keeps a copy of this repository and refreshes it every 24 hours, so the game never reads GitHub directly.
 
 ## Add your stadium
 

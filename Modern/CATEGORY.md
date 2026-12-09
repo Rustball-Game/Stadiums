@@ -1,0 +1,1 @@
+Stadiums for Futball, the football mode of Rustball. Throw-ins, corners, goal kicks, offside, fouls and penalties follow football rules. Pick one of these and turn on Futball rules in the room settings.
