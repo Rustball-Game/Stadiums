@@ -126,9 +126,12 @@
 
 	"rustball" : {
 		"rules": ["haxball", "football"],
-		"football": { "halfWidth": 950, "halfHeight": 443, "goalHalfWidth": 80 },
+		"football": { "halfWidth": 950, "halfHeight": 443, "goalHalfWidth": 80, "penaltyAreas": [
+      { "team" : "red", "points" : [ [-950, -177], [-669, -177], [-669, 177], [-950, 177] ], "spot" : [-777, 0] },
+      { "team" : "blue", "points" : [ [950, -177], [669, -177], [669, 177], [950, 177] ], "spot" : [777, 0] }
+    ] },
 		"lighting" : { "kind" : "night", "intensity" : 0.7 },
-		"description" : "Night match under the floodlights: a dark sky, glowing lamps over the stands and a bright pitch to play on.",
+		"description" : "Floodlit night football: glowing lamps, a dark sky and penalty areas lit up for every restart and spot kick.",
 		"scenery" : {
 			"stands" : [
 				{ "x" : -475, "y" : -498, "width" : 950, "height" : 48, "style" : "terrace", "density" : 1, "crowdStyle" : "supporters", "team" : "blue" },
