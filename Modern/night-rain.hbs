@@ -85,9 +85,12 @@
 
 	"rustball" : {
 		"rules": ["haxball", "football"],
-		"football": { "halfWidth": 370, "halfHeight": 170, "goalHalfWidth": 64 },
+		"football": { "halfWidth": 370, "halfHeight": 170, "goalHalfWidth": 64, "penaltyAreas": [
+      { "team" : "red", "points" : [ [-370, -78.5], [-261, -78.5], [-261, 78.5], [-370, 78.5] ], "spot" : [-302.5, 0] },
+      { "team" : "blue", "points" : [ [370, -78.5], [261, -78.5], [261, 78.5], [370, 78.5] ], "spot" : [302.5, 0] }
+    ] },
 
-		"description" : "Classic pitch at night in the rain: dark sky, lamp glows and steady rain.",
+		"description" : "Rainy night football: lamps glow through the drizzle, the pitch turns slick and every penalty area lights up for the spot kick.",
 
 		"lighting" : { "kind" : "night", "intensity" : 0.4, "saturation" : 0.75 },
 
