@@ -1,0 +1,183 @@
+{
+
+	"name" : "Slipstream",
+
+	"width" : 1024,
+
+	"height" : 660,
+
+	"spawnDistance" : 200,
+
+	"bg" : { "type" : "grass", "width" : 950, "height" : 443, "kickOffRadius" : 80, "cornerRadius" : 0, "rustball" : { "theme" : "night" } },
+
+	"vertexes" : [
+		/* 0 */ { "x" : 0, "y" : 443, "trait" : "kickOffBarrier" },
+		/* 1 */ { "x" : 0, "y" : 80, "trait" : "kickOffBarrier" },
+		/* 2 */ { "x" : 0, "y" : -80, "trait" : "kickOffBarrier" },
+		/* 3 */ { "x" : 0, "y" : -443, "trait" : "kickOffBarrier" },
+
+		/* 4 */ { "x" : -950, "y" : -100 },
+		/* 5 */ { "x" : -950, "y" : 100 },
+		/* 6 */ { "x" : 950, "y" : -100 },
+		/* 7 */ { "x" : 950, "y" : 100 },
+
+		/* 8 */ { "x" : -990, "y" : -80, "trait" : "goalNet" },
+		/* 9 */ { "x" : -990, "y" : 80, "trait" : "goalNet" },
+		/* 10 */ { "x" : 990, "y" : -80, "trait" : "goalNet" },
+		/* 11 */ { "x" : 990, "y" : 80, "trait" : "goalNet" },
+
+		/* 12 */ { "x" : -669, "y" : 75, "cMask" : [] },
+		/* 13 */ { "x" : -669, "y" : -75, "cMask" : [] },
+		/* 14 */ { "x" : 669, "y" : -75, "cMask" : [] },
+		/* 15 */ { "x" : 669, "y" : 75, "cMask" : [] },
+
+		/* 16 */ { "x" : -950, "y" : -443, "trait" : "ballArea" },
+		/* 17 */ { "x" : 950, "y" : -443, "trait" : "ballArea" },
+		/* 18 */ { "x" : 950, "y" : 443, "trait" : "ballArea" },
+		/* 19 */ { "x" : -950, "y" : 443, "trait" : "ballArea" },
+
+		/* 20 */ { "x" : 0, "y" : 477, "trait" : "kickOffBarrier" },
+		/* 21 */ { "x" : 0, "y" : -477, "trait" : "kickOffBarrier" },
+
+	],
+
+	"segments" : [
+		{ "v0" : 4, "v1" : 8, "curve" : -90, "trait" : "goalNet", "color" : "FF5A4F" },
+		{ "v0" : 8, "v1" : 9, "trait" : "goalNet", "color" : "FF5A4F" },
+		{ "v0" : 9, "v1" : 5, "curve" : -90, "trait" : "goalNet", "color" : "FF5A4F" },
+		{ "v0" : 6, "v1" : 10, "curve" : 90, "trait" : "goalNet", "color" : "4F9BFF" },
+		{ "v0" : 10, "v1" : 11, "trait" : "goalNet", "color" : "4F9BFF" },
+		{ "v0" : 11, "v1" : 7, "curve" : 90, "trait" : "goalNet", "color" : "4F9BFF" },
+
+		{ "v0" : 0, "v1" : 1, "trait" : "kickOffBarrier", "vis" : true, "color" : "ffffff", "rustball" : { "lineWidth" : 4, "opacity" : 0.9 } },
+		{ "v0" : 1, "v1" : 2, "curve" : 180, "cGroup" : ["blueKO" ], "trait" : "kickOffBarrier", "vis" : true, "color" : "ffffff", "rustball" : { "lineWidth" : 4, "opacity" : 0.9 } },
+		{ "v0" : 1, "v1" : 2, "curve" : -180, "cGroup" : ["redKO" ], "trait" : "kickOffBarrier", "vis" : true, "color" : "ffffff", "rustball" : { "lineWidth" : 4, "opacity" : 0.9 } },
+		{ "v0" : 2, "v1" : 3, "trait" : "kickOffBarrier", "vis" : true, "color" : "ffffff", "rustball" : { "lineWidth" : 4, "opacity" : 0.9 } },
+		{ "v0" : 20, "v1" : 0, "trait" : "kickOffBarrier" },
+		{ "v0" : 3, "v1" : 21, "trait" : "kickOffBarrier" },
+
+		{ "v0" : 13, "v1" : 12, "curve" : 110, "vis" : true, "color" : "ffffff", "cMask" : [], "rustball" : { "lineWidth" : 4, "opacity" : 0.16 } },
+		{ "v0" : 14, "v1" : 15, "curve" : -110, "vis" : true, "color" : "ffffff", "cMask" : [], "rustball" : { "lineWidth" : 4, "opacity" : 0.16 } },
+
+		{ "v0" : 19, "v1" : 18, "trait" : "ballArea", "vis" : true, "color" : "ffffff", "rustball" : { "lineWidth" : 4, "opacity" : 0.9 } },
+		{ "v0" : 16, "v1" : 17, "trait" : "ballArea", "vis" : true, "color" : "ffffff", "rustball" : { "lineWidth" : 4, "opacity" : 0.9 } },
+		{ "v0" : 19, "v1" : 5, "trait" : "ballArea", "vis" : true, "color" : "ffffff", "rustball" : { "lineWidth" : 4, "opacity" : 0.9 } },
+		{ "v0" : 16, "v1" : 4, "trait" : "ballArea", "vis" : true, "color" : "ffffff", "rustball" : { "lineWidth" : 4, "opacity" : 0.9 } },
+		{ "v0" : 17, "v1" : 6, "trait" : "ballArea", "vis" : true, "color" : "ffffff", "rustball" : { "lineWidth" : 4, "opacity" : 0.9 } },
+		{ "v0" : 7, "v1" : 18, "trait" : "ballArea", "vis" : true, "color" : "ffffff", "rustball" : { "lineWidth" : 4, "opacity" : 0.9 } },
+
+		{ "v0" : 4, "v1" : 5, "vis" : true, "color" : "ffffff", "cMask" : [], "rustball" : { "lineWidth" : 4 } },
+		{ "v0" : 6, "v1" : 7, "vis" : true, "color" : "ffffff", "cMask" : [], "rustball" : { "lineWidth" : 4 } }
+
+	],
+
+	"goals" : [
+		{ "p0" : [-950,-100 ], "p1" : [-950,100 ], "team" : "red" },
+		{ "p0" : [950,100 ], "p1" : [950,-100 ], "team" : "blue" }
+
+	],
+
+	"discs" : [
+		{ "pos" : [-950,100 ], "color" : "E56E56", "trait" : "goalPost" },
+		{ "pos" : [-950,-100 ], "color" : "E56E56", "trait" : "goalPost" },
+		{ "pos" : [950,100 ], "color" : "5689E5", "trait" : "goalPost" },
+		{ "pos" : [950,-100 ], "color" : "5689E5", "trait" : "goalPost" },
+
+		{ "pos" : [-330,215 ], "color" : "FF5A4F", "trait" : "pad" },
+		{ "pos" : [-330,-215 ], "color" : "FF5A4F", "trait" : "pad" },
+		{ "pos" : [330,215 ], "color" : "4F9BFF", "trait" : "pad" },
+		{ "pos" : [330,-215 ], "color" : "4F9BFF", "trait" : "pad" }
+
+	],
+
+	"planes" : [
+		{ "normal" : [0,1 ], "dist" : -477, "bCoef" : 0.1 },
+		{ "normal" : [0,-1 ], "dist" : -477, "bCoef" : 0.1 },
+		{ "normal" : [1,0 ], "dist" : -1024, "bCoef" : 0.1 },
+		{ "normal" : [-1,0 ], "dist" : -1024, "bCoef" : 0.1 },
+
+		{ "normal" : [0,1 ], "dist" : -444, "bCoef" : 0.5, "trait" : "ballArea" },
+		{ "normal" : [0,-1 ], "dist" : -444, "bCoef" : 0.5, "trait" : "ballArea" }
+
+	],
+
+	"traits" : {
+		"ballArea" : { "vis" : false, "bCoef" : 1, "cMask" : ["ball" ] },
+		"goalPost" : { "radius" : 8, "invMass" : 0, "bCoef" : 0.5, "rustball" : { "outlineWidth" : 3, "outlineColor" : "FFFFFF" } },
+		"pad" : { "radius" : 24, "invMass" : 0, "bCoef" : 2, "cMask" : ["ball" ], "rustball" : { "opacity" : 0.75, "outlineWidth" : 5, "outlineColor" : "FFFFFF" } },
+		"goalNet" : { "vis" : true, "bCoef" : 0.1, "cMask" : ["ball" ] },
+		"kickOffBarrier" : { "vis" : false, "bCoef" : 0.1, "cGroup" : ["redKO","blueKO" ], "cMask" : ["red","blue" ] }
+
+	},
+
+	"playerPhysics" : {
+		"bCoef" : 0.5,
+		"invMass" : 0.5,
+		"damping" : 0.975,
+		"acceleration" : 0.11410875,
+		"kickingAcceleration" : 0.08875125,
+		"kickingDamping" : 0.975,
+		"kickStrength" : 7.5
+
+	},
+
+	"ballPhysics" : {
+		"radius" : 8,
+		"bCoef" : 0.6,
+		"invMass" : 1,
+		"damping" : 0.99,
+		"color" : "ffffff"
+
+	},
+
+	"rustball" : {
+		"rules": ["haxball", "football"],
+		"football": { "halfWidth": 950, "halfHeight": 443, "goalHalfWidth": 100, "penaltyAreas": [
+			{ "team" : "red", "points" : [ [-950, -177], [-669, -177], [-669, 177], [-950, 177] ], "spot" : [-777, 0] },
+			{ "team" : "blue", "points" : [ [950, -177], [669, -177], [669, 177], [950, 177] ], "spot" : [777, 0] }
+		] },
+		"description" : "Ride the painted lanes: red flies down the top wing, blue down the bottom one. Four pads fire the ball straight back.",
+		"zones" : [
+			{"name": "Red lane", "points": [[-700, -443], [700, -443], [640, -325], [-640, -325]], "effects": [{"type": "wind", "value": [0.03, 0]}]},
+			{"name": "Blue lane", "points": [[700, 443], [-700, 443], [-640, 325], [640, 325]], "effects": [{"type": "wind", "value": [-0.03, 0]}]}
+		],
+		"shapes" : [
+			{"type": "area", "points": [[-950, -443], [-250, -443], [-250, 443], [-950, 443]], "color": "FF5A4F", "opacity": 0.34, "gradient": "linear", "color2": "FF5A4F", "opacity2": 0, "angle": 0, "rustball": {"name": "Red half"}},
+			{"type": "area", "points": [[950, -443], [250, -443], [250, 443], [950, 443]], "color": "4F9BFF", "opacity": 0.34, "gradient": "linear", "color2": "4F9BFF", "opacity2": 0, "angle": 180, "rustball": {"name": "Blue half"}},
+			{"type": "area", "points": [[-700, -443], [700, -443], [640, -325], [-640, -325]], "color": "FF5A4F", "opacity": 0, "gradient": "linear", "color2": "FF5A4F", "opacity2": 0.45, "angle": 0, "rustball": {"name": "Red lane"}},
+			{"type": "area", "points": [[-590, -404.0], [-581, -404.0], [-567, -384.0], [-581, -364.0], [-590, -364.0], [-576, -384.0]], "color": "FFFFFF", "opacity": 0.08, "rustball": {"name": "Red lane arrow 1"}},
+			{"type": "area", "points": [[-440, -404.0], [-431, -404.0], [-417, -384.0], [-431, -364.0], [-440, -364.0], [-426, -384.0]], "color": "FFFFFF", "opacity": 0.11, "rustball": {"name": "Red lane arrow 2"}},
+			{"type": "area", "points": [[-290, -404.0], [-281, -404.0], [-267, -384.0], [-281, -364.0], [-290, -364.0], [-276, -384.0]], "color": "FFFFFF", "opacity": 0.15, "rustball": {"name": "Red lane arrow 3"}},
+			{"type": "area", "points": [[-140, -404.0], [-131, -404.0], [-117, -384.0], [-131, -364.0], [-140, -364.0], [-126, -384.0]], "color": "FFFFFF", "opacity": 0.18, "rustball": {"name": "Red lane arrow 4"}},
+			{"type": "area", "points": [[10, -404.0], [19, -404.0], [33, -384.0], [19, -364.0], [10, -364.0], [24, -384.0]], "color": "FFFFFF", "opacity": 0.22, "rustball": {"name": "Red lane arrow 5"}},
+			{"type": "area", "points": [[160, -404.0], [169, -404.0], [183, -384.0], [169, -364.0], [160, -364.0], [174, -384.0]], "color": "FFFFFF", "opacity": 0.25, "rustball": {"name": "Red lane arrow 6"}},
+			{"type": "area", "points": [[310, -404.0], [319, -404.0], [333, -384.0], [319, -364.0], [310, -364.0], [324, -384.0]], "color": "FFFFFF", "opacity": 0.29, "rustball": {"name": "Red lane arrow 7"}},
+			{"type": "area", "points": [[460, -404.0], [469, -404.0], [483, -384.0], [469, -364.0], [460, -364.0], [474, -384.0]], "color": "FFFFFF", "opacity": 0.32, "rustball": {"name": "Red lane arrow 8"}},
+			{"type": "area", "points": [[700, 443], [-700, 443], [-640, 325], [640, 325]], "color": "4F9BFF", "opacity": 0, "gradient": "linear", "color2": "4F9BFF", "opacity2": 0.45, "angle": 180, "rustball": {"name": "Blue lane"}},
+			{"type": "area", "points": [[590, 404.0], [581, 404.0], [567, 384.0], [581, 364.0], [590, 364.0], [576, 384.0]], "color": "FFFFFF", "opacity": 0.08, "rustball": {"name": "Blue lane arrow 1"}},
+			{"type": "area", "points": [[440, 404.0], [431, 404.0], [417, 384.0], [431, 364.0], [440, 364.0], [426, 384.0]], "color": "FFFFFF", "opacity": 0.11, "rustball": {"name": "Blue lane arrow 2"}},
+			{"type": "area", "points": [[290, 404.0], [281, 404.0], [267, 384.0], [281, 364.0], [290, 364.0], [276, 384.0]], "color": "FFFFFF", "opacity": 0.15, "rustball": {"name": "Blue lane arrow 3"}},
+			{"type": "area", "points": [[140, 404.0], [131, 404.0], [117, 384.0], [131, 364.0], [140, 364.0], [126, 384.0]], "color": "FFFFFF", "opacity": 0.18, "rustball": {"name": "Blue lane arrow 4"}},
+			{"type": "area", "points": [[-10, 404.0], [-19, 404.0], [-33, 384.0], [-19, 364.0], [-10, 364.0], [-24, 384.0]], "color": "FFFFFF", "opacity": 0.22, "rustball": {"name": "Blue lane arrow 5"}},
+			{"type": "area", "points": [[-160, 404.0], [-169, 404.0], [-183, 384.0], [-169, 364.0], [-160, 364.0], [-174, 384.0]], "color": "FFFFFF", "opacity": 0.25, "rustball": {"name": "Blue lane arrow 6"}},
+			{"type": "area", "points": [[-310, 404.0], [-319, 404.0], [-333, 384.0], [-319, 364.0], [-310, 364.0], [-324, 384.0]], "color": "FFFFFF", "opacity": 0.29, "rustball": {"name": "Blue lane arrow 7"}},
+			{"type": "area", "points": [[-460, 404.0], [-469, 404.0], [-483, 384.0], [-469, 364.0], [-460, 364.0], [-474, 384.0]], "color": "FFFFFF", "opacity": 0.32, "rustball": {"name": "Blue lane arrow 8"}},
+			{"type": "rect", "x": -809.5, "y": 0, "width": 281, "height": 354, "color": "FF5A4F", "opacity": 0.16, "outlineWidth": 4, "outlineColor": "FFFFFF", "rustball": {"name": "Red box"}},
+			{"type": "ellipse", "x": -777, "y": 0, "width": 12, "height": 12, "color": "FFFFFF", "rustball": {"name": "Red box spot"}},
+			{"type": "rect", "x": 809.5, "y": 0, "width": 281, "height": 354, "color": "4F9BFF", "opacity": 0.16, "outlineWidth": 4, "outlineColor": "FFFFFF", "rustball": {"name": "Blue box"}},
+			{"type": "ellipse", "x": 777, "y": 0, "width": 12, "height": 12, "color": "FFFFFF", "rustball": {"name": "Blue box spot"}},
+			{"type": "ellipse", "x": -330, "y": 215, "width": 150, "height": 150, "color": "FF5A4F", "opacity": 0.6, "gradient": "radial", "color2": "FF5A4F", "opacity2": 0, "rustball": {"name": "Pad glow"}},
+			{"type": "ellipse", "x": -330, "y": -215, "width": 150, "height": 150, "color": "FF5A4F", "opacity": 0.6, "gradient": "radial", "color2": "FF5A4F", "opacity2": 0, "rustball": {"name": "Pad glow"}},
+			{"type": "ellipse", "x": 330, "y": 215, "width": 150, "height": 150, "color": "4F9BFF", "opacity": 0.6, "gradient": "radial", "color2": "4F9BFF", "opacity2": 0, "rustball": {"name": "Pad glow"}},
+			{"type": "ellipse", "x": 330, "y": -215, "width": 150, "height": 150, "color": "4F9BFF", "opacity": 0.6, "gradient": "radial", "color2": "4F9BFF", "opacity2": 0, "rustball": {"name": "Pad glow"}},
+			{"type": "ellipse", "x": 0, "y": 0, "width": 460, "height": 460, "color": "FFFFFF", "opacity": 0.2, "gradient": "radial", "color2": "FFFFFF", "opacity2": 0, "rustball": {"name": "Centre glow"}},
+			{"type": "text", "x": 0, "y": 0, "text": "SLIPSTREAM", "height": 150, "color": "FFFFFF", "opacity": 0.13, "rustball": {"name": "Title"}}
+		],
+		"scenery" : {
+			"stands" : [
+				{ "x" : -475, "y" : -498, "width" : 950, "height" : 48, "style" : "terrace", "density" : 1, "crowdStyle" : "supporters", "team" : "red" },
+				{ "x" : 475, "y" : -498, "width" : 950, "height" : 48, "style" : "terrace", "density" : 1, "crowdStyle" : "supporters", "team" : "blue" }
+			]
+		}
+	}
+}
